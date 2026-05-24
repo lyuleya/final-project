@@ -1,0 +1,10 @@
+export function getUserInitials(name: string) {
+  return name
+    .trim()
+    .split(' ')
+    .filter(Boolean)
+    .map((part) => part[0])
+    .join('')
+    .slice(0, 2)
+    .toUpperCase();
+}
